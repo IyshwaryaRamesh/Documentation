@@ -1,0 +1,38 @@
+Daily Learning Documentation
+
+Date: November 4, 2025
+
+Topics Covered:
+
+API Status Codes
+Today, I explored the different status codes used in APIs and understood how they help in identifying the success or failure of a request.
+
+2xx codes represent successful operations (for example, 200 OK indicates that the request was successful).
+
+3xx codes indicate redirection, such as 301 Moved Permanently.
+
+4xx codes represent client-side errors (for instance, 404 Not Found or 400 Bad Request).
+
+5xx codes refer to server-side issues, such as 500 Internal Server Error.
+I learned how these codes make debugging and response handling easier while integrating APIs.
+
+Headers in API
+I learned that headers play an important role in controlling and passing information between a client and a server. They define metadata like content type, authorization, caching policies, and more. Understanding how headers work helped me see how requests and responses are structured and secured in API communication.
+
+Azure Function
+I explored Azure Functions, which are serverless components that let us run small pieces of code without managing any infrastructure. I understood how they automatically scale based on trigger events like HTTP requests or timer-based schedules. I also learned the structure of a function and how it fits into cloud workflows to perform specific logic efficiently.
+
+Logic App in Azure
+I learned about Logic Apps, which provide a visual way to design workflows that connect different services. I explored how to create a logic app from scratch, add triggers, and build step-by-step workflows using various connectors.
+
+Triggers: I understood how to start a trigger — for example, using a scheduled or event-based trigger to initiate the workflow.
+
+Variables: Inside the logic app, I learned how to declare and initialize variables to store and manipulate data dynamically within the flow.
+
+Querying: I also explored how to perform queries within the logic app to extract specific information or filter data based on conditions.
+
+Loops (For Each): Additionally, I learned how to use a For Each loop to iterate through a list or array of data and perform actions on each item, which makes the workflow more automated and data-driven.
+
+Summary
+
+Overall, today’s learning gave me a deeper understanding of how APIs communicate using status codes and headers, along with a practical overview of Azure’s serverless services. I got hands-on with Azure Functions and Logic Apps, understanding how to create triggers, manage variables, execute queries, and implement loops. These concepts helped me connect the backend logic with cloud workflows in a more practical and automated way.
